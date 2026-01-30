@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="250dp"
+    android:height="250dp"
+    android:viewportWidth="250"
+    android:viewportHeight="250">
+    
+    <!-- Background circle -->
+    <path
+        android:fillColor="#FFF3E0"
+        android:pathData="M125,125m-120,0a120,120 0,1 1,240 0a120,120 0,1 1,-240 0"/>
+    
+    <!-- Phone outline -->
+    <path
+        android:fillColor="#6200EE"
+        android:pathData="M90,50h70c8,0 15,7 15,15v120c0,8 -7,15 -15,15H90c-8,0 -15,-7 -15,-15V65C75,57 82,50 90,50z"/>
+    
+    <!-- Phone screen -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M85,70h80v95H85z"/>
+    
+    <!-- Bell notification icon -->
+    <path
+        android:fillColor="#FF6F00"
+        android:pathData="M125,100c-8,0 -15,7 -15,15v10h30v-10C140,107 133,100 125,100z M110,130h30v5H110z"/>
+    
+    <!-- Notification badge -->
+    <path
+        android:fillColor="#F44336"
+        android:pathData="M145,95m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0"/>
+</vector>

@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Xpirly</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_active">Aktif</string>
+    <string name="nav_archive">Arsip</string>
+    <string name="nav_settings">Pengaturan</string>
+
+    <!-- Navigation (Legacy) -->
+    <string name="tab_active">Aktif</string>
+    <string name="tab_archive">Arsip</string>
+    <string name="tab_settings">Pengaturan</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Expiring Tracker</string>
+    <string name="dashboard_subtitle">Pantau kedaluwarsa produkmu</string>
+    <string name="stats_total_items">Total Barang Aktif</string>
+    <string name="stats_need_attention">Butuh Perhatian</string>
+    <string name="stats_message">Cek barang yang berwarna merah dan kuning!</string>
+    <string name="stats_saved_this_month">Bulan ini kamu menyelamatkan %d barang!</string>
+    <string name="stats_urgent_items">%d barang butuh perhatian (H-7 ke bawah)</string>
+    <string name="stats_total_tracked">Total %d barang terpantau</string>
+
+    <!-- Search & Filter -->
+    <string name="search_hint">Cari barang…</string>
+    <string name="filter_title">Filter &amp; Urutkan</string>
+    <string name="filter_category">Kategori</string>
+    <string name="filter_urgency">Urgency</string>
+    <string name="filter_sort">Urutkan</string>
+    <string name="filter_apply">Terapkan Filter</string>
+    <string name="urgency_critical">Kritis (H-0 sampai H-3)</string>
+    <string name="urgency_warning">Waspada (H-4 sampai H-7)</string>
+    <string name="urgency_safe">Aman (H-8 sampai H-14)</string>
+    <string name="urgency_very_safe">Sangat Aman (H-15+)</string>
+    <string name="sort_expiry">Tanggal Kedaluwarsa</string>
+    <string name="sort_name">Nama A-Z</string>
+    <string name="sort_added">Tanggal Ditambahkan</string>
+
+    <!-- Add/Edit Item -->
+    <string name="add_item_title">Tambah Barang Baru</string>
+    <string name="edit_item_title">Edit Barang</string>
+    <string name="field_item_name">Nama Barang</string>
+    <string name="field_item_name_hint">Contoh: Susu UHT Ultra Milk</string>
+    <string name="field_category">Kategori</string>
+    <string name="field_expiry_date">Tanggal Kedaluwarsa</string>
+    <string name="field_reminder">Ingatkan Saya</string>
+    <string name="field_notes">Catatan (Opsional)</string>
+    <string name="field_notes_hint">Tambahkan catatan…</string>
+    <string name="button_add_photo">Tambah Foto (Coming Soon)</string>
+    <string name="button_add_item">Tambah Barang</string>
+    <string name="button_save">Simpan</string>
+    <string name="button_cancel">Batal</string>
+    <string name="button_delete_all">Hapus Semua Arsip</string>
+    <string name="required_field">*</string>
+
+    <!-- Categories -->
+    <string name="category_food">Makanan</string>
+    <string name="category_drink">Minuman</string>
+    <string name="category_medicine">Obat</string>
+    <string name="category_skincare">Skincare</string>
+    <string name="category_cosmetics">Kosmetik</string>
+    <string name="category_document">Dokumen</string>
+    <string name="category_other">Lainnya</string>
+
+    <!-- Urgency Labels -->
+    <string name="urgency_expired">Expired</string>
+    <string name="urgency_today">Hari ini!</string>
+    <string name="urgency_tomorrow">Besok</string>
+    <string name="urgency_days_left">%d hari lagi</string>
+    <string name="exp_label">Exp</string>
+
+    <!-- Settings Sections -->
+    <string name="settings_notifications">Notifikasi</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_language">Bahasa</string>
+    <string name="settings_data">Manajemen Data</string>
+    <string name="settings_other">Lainnya</string>
+
+    <!-- Settings Items -->
+    <string name="settings_notification">Pengaturan Notifikasi</string>
+    <string name="settings_enable_notif">Aktifkan Notifikasi</string>
+    <string name="settings_enable_notifications">Aktifkan Notifikasi</string>
+    <string name="settings_notif_time">Waktu Notifikasi</string>
+    <string name="settings_notification_time">Waktu Notifikasi</string>
+    <string name="settings_appearance">Tampilan</string>
+    <string name="settings_theme_light">Terang</string>
+    <string name="settings_theme_dark">Gelap</string>
+    <string name="settings_theme_auto">Otomatis</string>
+    <string name="settings_language_indonesian">Indonesia</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_export">Export Data (CSV)</string>
+    <string name="settings_export_data">Export Data</string>
+    <string name="settings_import">Import Data (CSV)</string>
+    <string name="settings_import_data">Import Data</string>
+    <string name="settings_delete_all">Hapus Semua Data</string>
+    <string name="settings_delete_all_data">Hapus Semua Data</string>
+    <string name="settings_about">Tentang</string>
+    <string name="settings_version">Versi Aplikasi</string>
+    <string name="settings_developer">Developer</string>
+    <string name="settings_feedback">Beri Feedback</string>
+    <string name="settings_tutorial">Tutorial</string>
+
+    <!-- Archive -->
+    <string name="archive_delete_all">Hapus Semua Arsip</string>
+    <string name="archive_restore">Kembalikan ke Aktif</string>
+
+    <!-- Empty States -->
+    <string name="empty_active_title">Belum ada barang</string>
+    <string name="empty_active_subtitle">Tambah barang pertamamu dengan tombol + di bawah</string>
+    <string name="empty_archive_title">Semua barang aman! 🎉</string>
+    <string name="empty_archive_subtitle">Tidak ada barang yang sudah expired</string>
+    <string name="empty_search_title">Tidak ditemukan</string>
+    <string name="empty_search_subtitle">Tidak ditemukan barang dengan kata kunci \"%s\"</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Pantau Kedaluwarsa</string>
+    <string name="onboarding_desc_1">Simpan semua barang dan dapatkan pengingat otomatis sebelum expired</string>
+    <string name="onboarding_title_2">Notifikasi Pintar</string>
+    <string name="onboarding_desc_2">Terima notifikasi di waktu yang tepat untuk setiap barang penting</string>
+    <string name="onboarding_title_3">Hemat &amp; Aman</string>
+    <string name="onboarding_desc_3">Hindari pemborosan dan pastikan keluarga selalu menggunakan produk yang aman</string>
+    <string name="onboarding_skip">Lewati</string>
+    <string name="onboarding_next">Lanjut</string>
+    <string name="onboarding_start">Mulai</string>
+
+    <!-- Actions -->
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_archive">Arsipkan</string>
+    <string name="action_restore">Kembalikan</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Pengingat Kedaluwarsa</string>
+    <string name="notif_channel_desc">Notifikasi untuk barang yang akan segera kedaluwarsa</string>
+    <string name="notif_title">Pengingat Kedaluwarsa</string>
+    <string name="notif_items_expiring">%d barang akan segera kadaluwarsa!</string>
+    <string name="notif_item_expiring">%s akan kadaluwarsa %s</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_delete_title">Hapus Barang?</string>
+    <string name="dialog_delete_message">Barang ini akan dihapus permanen</string>
+    <string name="dialog_delete_all_title">Hapus Semua Arsip?</string>
+    <string name="dialog_delete_all_message">Semua barang di arsip akan dihapus permanen</string>
+    <string name="dialog_delete_all_data_title">Hapus Semua Data?</string>
+    <string name="dialog_delete_all_data_message">Semua barang (aktif dan arsip) akan dihapus permanen. Tindakan ini tidak dapat dibatalkan!</string>
+    <string name="dialog_confirm">Ya, Hapus</string>
+    <string name="dialog_cancel">Batal</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_item_added">Barang berhasil ditambahkan</string>
+    <string name="toast_item_updated">Barang berhasil diupdate</string>
+    <string name="toast_item_deleted">Barang dihapus</string>
+    <string name="toast_item_archived">Dipindahkan ke arsip</string>
+    <string name="toast_item_restored">Dikembalikan ke aktif</string>
+    <string name="toast_all_data_deleted">Semua data berhasil dihapus</string>
+    <string name="toast_export_success">Data berhasil di-export</string>
+    <string name="toast_import_success">Data berhasil di-import</string>
+    <string name="toast_error">Terjadi kesalahan</string>
+
+    <!-- Toast - Notifications -->
+    <string name="toast_notifications_enabled">Notifikasi diaktifkan</string>
+    <string name="toast_notifications_disabled">Notifikasi dinonaktifkan</string>
+    <string name="toast_notification_time_set">Waktu notifikasi diubah</string>
+
+    <!-- Toast - Theme -->
+    <string name="toast_theme_light">Tema terang diaktifkan</string>
+    <string name="toast_theme_dark">Tema gelap diaktifkan</string>
+    <string name="toast_theme_auto">Tema otomatis diaktifkan</string>
+
+    <!-- Validation -->
+    <string name="validation_name_required">Nama barang harus diisi</string>
+    <string name="validation_date_required">Tanggal kedaluwarsa harus diisi</string>
+    <string name="validation_date_invalid">Tanggal tidak boleh di masa lalu</string>
+
+    <!-- Reminder Intervals -->
+    <string name="reminder_1_day">H-1</string>
+    <string name="reminder_3_days">H-3</string>
+    <string name="reminder_7_days">H-7</string>
+    <string name="reminder_14_days">H-14</string>
+    <string name="reminder_30_days">H-30</string>
+
+    <!-- Language -->
+    <string name="lang_indonesian">Indonesia</string>
+    <string name="lang_english">English</string>
+</resources>

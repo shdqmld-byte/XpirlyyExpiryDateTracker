@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Xpirly</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_active">Active</string>
+    <string name="nav_archive">Archive</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Navigation (Legacy) -->
+    <string name="tab_active">Active</string>
+    <string name="tab_archive">Archive</string>
+    <string name="tab_settings">Settings</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Expiring Tracker</string>
+    <string name="dashboard_subtitle">Track your product expiration dates</string>
+    <string name="stats_total_items">Total Active Items</string>
+    <string name="stats_need_attention">Need Attention</string>
+    <string name="stats_message">Check items in red and yellow!</string>
+    <string name="stats_saved_this_month">You saved %d items this month!</string>
+    <string name="stats_urgent_items">%d items need attention (7 days or less)</string>
+    <string name="stats_total_tracked">Total %d items tracked</string>
+
+    <!-- Search & Filter -->
+    <string name="search_hint">Search items…</string>
+    <string name="filter_title">Filter &amp; Sort</string>
+    <string name="filter_category">Category</string>
+    <string name="filter_urgency">Urgency</string>
+    <string name="filter_sort">Sort By</string>
+    <string name="filter_apply">Apply Filter</string>
+    <string name="urgency_critical">Critical (0-3 days)</string>
+    <string name="urgency_warning">Warning (4-7 days)</string>
+    <string name="urgency_safe">Safe (8-14 days)</string>
+    <string name="urgency_very_safe">Very Safe (15+ days)</string>
+    <string name="sort_expiry">Expiration Date</string>
+    <string name="sort_name">Name A-Z</string>
+    <string name="sort_added">Date Added</string>
+
+    <!-- Add/Edit Item -->
+    <string name="add_item_title">Add New Item</string>
+    <string name="edit_item_title">Edit Item</string>
+    <string name="field_item_name">Item Name</string>
+    <string name="field_item_name_hint">Example: Ultra Milk UHT</string>
+    <string name="field_category">Category</string>
+    <string name="field_expiry_date">Expiration Date</string>
+    <string name="field_reminder">Remind Me</string>
+    <string name="field_notes">Notes (Optional)</string>
+    <string name="field_notes_hint">Add notes…</string>
+    <string name="button_add_photo">Add Photo (Coming Soon)</string>
+    <string name="button_add_item">Add Item</string>
+    <string name="button_save">Save</string>
+    <string name="button_cancel">Cancel</string>
+    <string name="button_delete_all">Delete All Archive</string>
+    <string name="required_field">*</string>
+
+    <!-- Categories -->
+    <string name="category_food">Food</string>
+    <string name="category_drink">Drink</string>
+    <string name="category_medicine">Medicine</string>
+    <string name="category_skincare">Skincare</string>
+    <string name="category_cosmetics">Cosmetics</string>
+    <string name="category_document">Document</string>
+    <string name="category_other">Other</string>
+
+    <!-- Urgency Labels -->
+    <string name="urgency_expired">Expired</string>
+    <string name="urgency_today">Today!</string>
+    <string name="urgency_tomorrow">Tomorrow</string>
+    <string name="urgency_days_left">%d days left</string>
+    <string name="exp_label">Exp</string>
+
+    <!-- Settings Sections -->
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_data">Data Management</string>
+    <string name="settings_other">Other</string>
+
+    <!-- Settings Items -->
+    <string name="settings_notification">Notification Settings</string>
+    <string name="settings_enable_notif">Enable Notifications</string>
+    <string name="settings_enable_notifications">Enable Notifications</string>
+    <string name="settings_notif_time">Notification Time</string>
+    <string name="settings_notification_time">Notification Time</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_auto">Auto</string>
+    <string name="settings_language_indonesian">Indonesia</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_export">Export Data (CSV)</string>
+    <string name="settings_export_data">Export Data</string>
+    <string name="settings_import">Import Data (CSV)</string>
+    <string name="settings_import_data">Import Data</string>
+    <string name="settings_delete_all">Delete All Data</string>
+    <string name="settings_delete_all_data">Delete All Data</string>
+    <string name="settings_about">About</string>
+    <string name="settings_version">App Version</string>
+    <string name="settings_developer">Developer</string>
+    <string name="settings_feedback">Give Feedback</string>
+    <string name="settings_tutorial">Tutorial</string>
+
+    <!-- Archive -->
+    <string name="archive_delete_all">Delete All Archive</string>
+    <string name="archive_restore">Restore to Active</string>
+
+    <!-- Empty States -->
+    <string name="empty_active_title">No items yet</string>
+    <string name="empty_active_subtitle">Add your first item with the + button below</string>
+    <string name="empty_archive_title">All items are safe! 🎉</string>
+    <string name="empty_archive_subtitle">No expired items</string>
+    <string name="empty_search_title">Not found</string>
+    <string name="empty_search_subtitle">No items found with keyword \"%s\"</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Track Expiration</string>
+    <string name="onboarding_desc_1">Store all items and get automatic reminders before they expire</string>
+    <string name="onboarding_title_2">Smart Notifications</string>
+    <string name="onboarding_desc_2">Receive notifications at the right time for every important item</string>
+    <string name="onboarding_title_3">Save &amp; Stay Safe</string>
+    <string name="onboarding_desc_3">Avoid waste and ensure your family always uses safe products</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_start">Get Started</string>
+
+    <!-- Actions -->
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_archive">Archive</string>
+    <string name="action_restore">Restore</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Expiry Reminders</string>
+    <string name="notif_channel_desc">Notifications for items about to expire</string>
+    <string name="notif_title">Expiry Reminder</string>
+    <string name="notif_items_expiring">%d items expiring soon!</string>
+    <string name="notif_item_expiring">%s will expire %s</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_delete_title">Delete Item?</string>
+    <string name="dialog_delete_message">This item will be permanently deleted</string>
+    <string name="dialog_delete_all_title">Delete All Archive?</string>
+    <string name="dialog_delete_all_message">All archived items will be permanently deleted</string>
+    <string name="dialog_delete_all_data_title">Delete All Data?</string>
+    <string name="dialog_delete_all_data_message">All data (active and archived) will be permanently deleted. This action cannot be undone!</string>
+    <string name="dialog_confirm">Yes, Delete</string>
+    <string name="dialog_cancel">Cancel</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_item_added">Item added successfully</string>
+    <string name="toast_item_updated">Item updated successfully</string>
+    <string name="toast_item_deleted">Item deleted</string>
+    <string name="toast_item_archived">Moved to archive</string>
+    <string name="toast_item_restored">Restored to active</string>
+    <string name="toast_all_data_deleted">All data deleted successfully</string>
+    <string name="toast_export_success">Data exported successfully</string>
+    <string name="toast_import_success">Data imported successfully</string>
+    <string name="toast_error">An error occurred</string>
+
+    <!-- Toast - Notifications -->
+    <string name="toast_notifications_enabled">Notifications enabled</string>
+    <string name="toast_notifications_disabled">Notifications disabled</string>
+    <string name="toast_notification_time_set">Notification time changed</string>
+
+    <!-- Toast - Theme -->
+    <string name="toast_theme_light">Light theme enabled</string>
+    <string name="toast_theme_dark">Dark theme enabled</string>
+    <string name="toast_theme_auto">Auto theme enabled</string>
+
+    <!-- Validation -->
+    <string name="validation_name_required">Item name is required</string>
+    <string name="validation_date_required">Expiration date is required</string>
+    <string name="validation_date_invalid">Date cannot be in the past</string>
+
+    <!-- Reminder Intervals -->
+    <string name="reminder_1_day">D-1</string>
+    <string name="reminder_3_days">D-3</string>
+    <string name="reminder_7_days">D-7</string>
+    <string name="reminder_14_days">D-14</string>
+    <string name="reminder_30_days">D-30</string>
+
+    <!-- Language -->
+    <string name="lang_indonesian">Indonesia</string>
+    <string name="lang_english">English</string>
+</resources>
